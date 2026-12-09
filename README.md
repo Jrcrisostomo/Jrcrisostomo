@@ -1,7 +1,7 @@
 ### Hi there 👋:<H3>Sejam Bem-vindo:
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Raleway&weight=800&size=32&pause=1000&color=3A0A5C&random=false&width=500&lines=Sou+Junior+Crisostomo)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Raleway&weight=800&size=32&pause=1000&color=3A0A5C&random=false&width=500&lines=Sou+Junior+Crisóstomo)](https://git.io/typing-svg)
  <H3>
     sou programador Front End, 🌱 atualmente estou aprendendo e criando projetos com:<h3/>
   
